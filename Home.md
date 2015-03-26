@@ -1,1 +1,3 @@
-[Getting Started](https://github.com/jahlborn/appengine-rest-server/blob/wiki/GettingStarted.md) with the App Engine Rest Server.
+[Getting Started](../../blob/wiki/GettingStarted.md) with the App Engine Rest Server.
+
+[Wiki Pages](../../tree/wiki)
